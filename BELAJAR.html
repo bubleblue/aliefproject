@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    
+</style>
+<body>
+    <header>
+        <div class="nav">  
+            <img src="logo.jpg" class="logo" alt="Company Logo">
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#" class="nav-link" data-page="store"><i class="fas fa-store"></i> Store</a></li>
+                <li class="cart-icon">
+                    <a href="#" class="nav-link" data-page="cart"><i class="fas fa-shopping-cart"></i> Cart</a>
+                    <span class="cart-count">3</span>
+                </li>
+            </ul>
+        </div>
+    </header>
+    
+    <!-- Home Page -->
+    <div id="home-page" class="page-container active">
+        <section class="hero">
+            <div class="slide-wrapper">
+                <div class="slider">
+                    <img id="slider1" src="https://images.tokopedia.net/img/cache/1208/NsjrJu/2025/7/24/ef7e6c9b-ff9c-476f-b5e1-141eb892fc96.jpg" 
+                    alt="Huawei Tablet Promotion">
+                    <img id="slider2" src="https://images.tokopedia.net/img/cache/1208/NsjrJu/2025/7/24/4757fea4-1813-4431-8b36-d26d2ddb4f01.jpg"
+                    alt="Swallow 8.8 Plus Promotion">
+                    <img id="slider3" src="https://images.tokopedia.net/img/cache/1208/NsjrJu/2025/7/24/4757fea4-1813-4431-8b36-d26d2ddb4f01.jpg"
+                    alt="Special Discount Promotion">
+                </div>
+                <div class="slider-nav">
+                    <a href="#slider1"></a>
+                    <a href="#slider2"></a>
+                    <a href="#slider3"></a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="categories">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+            </div>
+            
+            <div class="category-carousel">
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/9/3127195/3127195_e5b3e074-c897-4cf0-9ced-5572d0538e7c.jpg" alt="Food" href>
+                    <p>Food</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/9/3127195/3127195_c6f70915-577f-4cd4-834c-daf892265ef0.jpg" alt="Toys">
+                    <p>Toys</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/9/3127195/3127195_d7c67b76-9ff4-46f9-93a3-ec4be4918439.jpg" alt="Bags">
+                    <p>Bags</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/9/3127195/3127195_76d08c44-8194-4454-9fb0-1e7a64b656aa.jpg" alt="Shoes">
+                    <p>Shoes</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/9/3127195/3127195_cfe03d9c-d79f-4327-8247-458429e1b116.jpg" alt="Storage">
+                    <p>Storage</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/attachment/2018/8/11/3127195/3127195_2883bb63-8f91-4c9c-a423-d68b22e51b78.jpg" alt="Electronics">
+                    <p>Electronics</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="products">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6" class="product-image" alt="Earbuds W260NC">
+                    <div class="product-info">
+                        <h3 class="product-title">Earbuds W260NC - Wireless Noise Cancelling Earbuds</h3>
+                        <div class="product-price">$59.99</div>
+                        <button class="btn add-to-cart" data-id="1" data-name="Earbuds W260NC" data-price="59.99" data-image="https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g" class="product-image" alt="Minecraft Game">
+                    <div class="product-info">
+                        <h3 class="product-title">Minecraft Java & Bedrock - PC Key Original</h3>
+                        <div class="product-price">$29.99</div>
+                        <button class="btn add-to-cart" data-id="2" data-name="Minecraft Java & Bedrock" data-price="29.99" data-image="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="https://down-sg.img.susercontent.com/file/sg-11134201-7rbl7-llxwga66xe1lb3@resize_w900_nl.webp" class="product-image" alt="NY Baseball Cap">
+                    <div class="product-info">
+                        <h3 class="product-title">NY Baseball Cap - Plain Cotton Material</h3>
+                        <div class="product-price">$14.99</div>
+                        <button class="btn add-to-cart" data-id="3" data-name="NY Baseball Cap" data-price="14.99" data-image="https://down-sg.img.susercontent.com/file/sg-11134201-7rbl7-llxwga66xe1lb3@resize_w900_nl.webp">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="smart_watch_x9.jpg" class="product-image" alt="Smart Watch">
+                    <div class="product-info">
+                        <h3 class="product-title">Smart Watch X9 - Fitness Tracker with Heart Rate Monitor</h3>
+                        <div class="product-price">$79.99</div>
+                        <button class="btn add-to-cart" data-id="4" data-name="Smart Watch X9" data-price="79.99" data-image="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Store Page -->
+    <div id="store-page" class="page-container">
+        <div class="store-header">
+            <h1>Our Products</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search products...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        
+        <div class="filter-options">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Electronics</button>
+            <button class="filter-btn">Fashion</button>
+            <button class="filter-btn">Games</button>
+            <button class="filter-btn">Accessories</button>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6" class="product-image" alt="Earbuds W260NC">
+                <div class="product-info">
+                    <h3 class="product-title">Earbuds W260NC - Wireless Noise Cancelling Earbuds</h3>
+                    <div class="product-price">$59.99</div>
+                    <button class="btn add-to-cart" data-id="1" data-name="Earbuds W260NC" data-price="59.99" data-image="https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g" class="product-image" alt="Minecraft Game">
+                <div class="product-info">
+                    <h3 class="product-title">Minecraft Java & Bedrock - PC Key Original</h3>
+                    <div class="product-price">$29.99</div>
+                    <button class="btn add-to-cart" data-id="2" data-name="Minecraft Java & Bedrock" data-price="29.99" data-image="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://down-sg.img.susercontent.com/file/sg-11134201-7rbl7-llxwga66xe1lb3@resize_w900_nl.webp" class="product-image" alt="NY Baseball Cap">
+                <div class="product-info">
+                    <h3 class="product-title">NY Baseball Cap - Plain Cotton Material</h3>
+                    <div class="product-price">$14.99</div>
+                    <button class="btn add-to-cart" data-id="3" data-name="NY Baseball Cap" data-price="14.99" data-image="https://down-sg.img.susercontent.com/file/sg-11134201-7rbl7-llxwga66xe1lb3@resize_w900_nl.webp">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/700/product-1/2018/2/21/0/0_0679fd5d-400b-41e5-ac00-9f567291b008_360_360.jpg" class="product-image" alt="Smart Watch">
+                <div class="product-info">
+                    <h3 class="product-title">Smart Watch X9 - Fitness Tracker with Heart Rate Monitor</h3>
+                    <div class="product-price">$79.99</div>
+                    <button class="btn add-to-cart" data-id="4" data-name="Smart Watch X9" data-price="79.99" data-image="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/700/o3syd0/1997/1/1/e091c36989f94360b1c7b4f50a85d87d~.jpeg" class="product-image" alt="Wireless Keyboard">
+                <div class="product-info">
+                    <h3 class="product-title">Wireless Keyboard and Mouse Combo</h3>
+                    <div class="product-price">$39.99</div>
+                    <button class="btn add-to-cart" data-id="5" data-name="Wireless Keyboard and Mouse" data-price="39.99" data-image="https://images.tokopedia.net/img/cache/200/product-1/2020/6/18/9331660/9331660_6a7d5a6e-0c2c-4c0c-9f0c-8b3c3b3b3b3b.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/700/aphluv/1997/1/1/cceff3a4a6544958a62661ec60572912~.jpeg" alt="Bluetooth Speaker" style="height: 350px; width: 350px;">
+                <div class="product-info">
+                    <h3 class="product-title">Portable Bluetooth Speaker</h3>
+                    <div class="product-price">$49.99</div>
+                    <button class="btn add-to-cart" data-id="6" data-name="Portable Bluetooth Speaker" data-price="49.99" data-image="https://images.tokopedia.net/img/cache/200/product-1/2020/6/18/9331660/9331660_6a7d5a6e-0c2c-4c0c-9f0c-8b3c3b3b3b3b.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/700/VqbcmM/2023/4/5/592fce41-a17c-4119-934f-eb93dbc763fe.jpg" class="product-image" alt="Gaming Headset">
+                <div class="product-info">
+                    <h3 class="product-title">Gaming Headset with Mic</h3>
+                    <div class="product-price">$69.99</div>
+                    <button class="btn add-to-cart" data-id="7" data-name="Gaming Headset with Mic" data-price="69.99" data-image="https://images.tokopedia.net/img/cache/200/product-1/2020/6/18/9331660/9331660_6a7d5a6e-0c2c-4c0c-9f0c-8b3c3b3b3b3b.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.tokopedia.net/img/cache/700/aphluv/1997/1/1/bcef0e9486794b4f94dfa2058d31904c~.jpeg" class="product-image" alt="Smartphone Holder">
+                <div class="product-info">
+                    <h3 class="product-title">Adjustable Smartphone Holder</h3>
+                    <div class="product-price">$12.99</div>
+                    <button class="btn add-to-cart" data-id="8" data-name="Adjustable Smartphone Holder" data-price="12.99" data-image="https://images.tokopedia.net/img/cache/200/product-1/2020/6/18/9331660/9331660_6a7d5a6e-0c2c-4c0c-9f0c-8b3c3b3b3b3b.jpg">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Cart Page -->
+    <div id="cart-page" class="page-container">
+        <h1>Your Shopping Cart</h1>
+        
+        <div class="cart-container">
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6" class="cart-item-img" alt="Earbuds W260NC">
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Earbuds W260NC - Wireless Noise Cancelling Earbuds</h3>
+                        <div class="cart-item-price">$59.99</div>
+                        <div class="quantity-control">
+                            <button class="quantity-btn minus">-</button>
+                            <input type="text" class="quantity" value="1" readonly>
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item"><i class="fas fa-times"></i></button>
+                </div>
+                
+                <div class="cart-item">
+                    <img src="https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g" class="cart-item-img" alt="Minecraft Game">
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Minecraft Java & Bedrock - PC Key Original</h3>
+                        <div class="cart-item-price">$29.99</div>
+                        <div class="quantity-control">
+                            <button class="quantity-btn minus">-</button>
+                            <input type="text" class="quantity" value="1" readonly>
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-item"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+            
+            <div class="cart-summary">
+                <h3 class="summary-title">Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$89.98</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>$5.99</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax</span>
+                    <span>$8.10</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Total</span>
+                    <span>$104.07</span>
+                </div>
+                <button class="btn checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">Featured Items</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">On Sale</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="newsletter-signup">
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2023 E-Commerce Store. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Simple page navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all links
+                document.querySelectorAll('.nav-link').forEach(el => el.classList.remove('active'));
+                
+                // Add active class to clicked link
+                this.classList.add('active');
+                
+                // Hide all pages
+                document.querySelectorAll('.page-container').forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Show selected page
+                const pageId = this.getAttribute('data-page') + '-page';
+                document.getElementById(pageId).classList.add('active');
+            });
+        });
+        
+        // Cart functionality
+        let cartItems = [
+            { id: 1, name: "Earbuds W260NC", price: 59.99, quantity: 1, image: "https://down-sg.img.susercontent.com/file/sg-11134201-7rfi1-m43zqflevchwd6" },
+            { id: 2, name: "Minecraft Java & Bedrock", price: 29.99, quantity: 1, image: "https://images.tokopedia.net/img/cache/200/VqbcmM/2023/9/27/ef7cb4de-6511-4811-8512-e0167d1b4743.jpg.webp?ect=4g" }
+        ];
+        
+        // Update cart count
+        function updateCartCount() {
+            const totalItems = cartItems.reduce((total, item) => total + item.quantity, 0);
+            document.querySelector('.cart-count').textContent = totalItems;
+        }
+        
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const id = this.getAttribute('data-id');
+                const name = this.getAttribute('data-name');
+                const price = parseFloat(this.getAttribute('data-price'));
+                const image = this.getAttribute('data-image');
+                
+                // Check if item already in cart
+                const existingItem = cartItems.find(item => item.id == id);
+                
+                if (existingItem) {
+                    existingItem.quantity += 1;
+                } else {
+                    cartItems.push({
+                        id: parseInt(id),
+                        name,
+                        price,
+                        quantity: 1,
+                        image
+                    });
+                }
+                
+                updateCartCount();
+                
+                // Show success message
+                alert(`${name} has been added to your cart!`);
+            });
+        });
+        
+        // Initialize cart count
+        updateCartCount();
+        
+        // Quantity controls in cart
+        document.querySelectorAll('.quantity-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const input = this.parentElement.querySelector('.quantity');
+                let value = parseInt(input.value);
+                
+                if (this.classList.contains('minus') && value > 1) {
+                    value--;
+                } else if (this.classList.contains('plus')) {
+                    value++;
+                }
+                
+                input.value = value;
+                
+                // Update cart total (in a real app, you would update the cartItems array and recalculate)
+                updateCartTotal();
+            });
+        });
+        
+        // Remove item from cart
+        document.querySelectorAll('.remove-item').forEach(button => {
+            button.addEventListener('click', function() {
+                const item = this.closest('.cart-item');
+                item.remove();
+                
+                // In a real app, you would remove from cartItems array and update
+                updateCartTotal();
+                updateCartCount();
+            });
+        });
+        
+        // Calculate cart total
+        function updateCartTotal() {
+            // In a real app, you would calculate from cartItems array
+            const subtotal = 89.98;
+            const shipping = 5.99;
+            const tax = 8.10;
+            const total = subtotal + shipping + tax;
+            
+            document.querySelector('.summary-row:nth-child(1) span:last-child').textContent = `$${subtotal.toFixed(2)}`;
+            document.querySelector('.summary-row:nth-child(2) span:last-child').textContent = `$${shipping.toFixed(2)}`;
+            document.querySelector('.summary-row:nth-child(3) span:last-child').textContent = `$${tax.toFixed(2)}`;
+            document.querySelector('.summary-total span:last-child').textContent = `$${total.toFixed(2)}`;
+        }
+        
+        // Initialize cart total
+        updateCartTotal();
+    </script>
+</body>
+</html>
